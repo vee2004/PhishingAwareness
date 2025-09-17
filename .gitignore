@@ -1,0 +1,52 @@
+# Visual Studio cache / settings / build
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Aa]rtifacts/
+
+# ASP.NET specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+*.psmdcp
+
+# Entity Framework
+*_i.c
+*_p.c
+*_h.h
+*.dbmdl
+
+# Logs
+*.log
+
+# Others
+*.vspscc
+*.vssscc
+*.scc
+*.cache
+*.db
+*.bak
+
+# Optional: secrets / configs
+secrets.json
+appsettings.Development.json

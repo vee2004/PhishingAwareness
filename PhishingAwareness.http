@@ -1,0 +1,6 @@
+@PhishingAwareness_HostAddress = http://localhost:5020
+
+GET {{PhishingAwareness_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
